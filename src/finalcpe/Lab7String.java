@@ -12,7 +12,7 @@ public class Lab7String {
         String month = scanner.nextLine();
         String input = name + " "+month;
         char chars[] = input.toCharArray();
-        byte b[] = new byte [chars.length];
+        byte b[] = new byte [chars.length]; //declare empty byte array
          boolean done = false;
         System.out.println("\nEntire String: "+input);
 

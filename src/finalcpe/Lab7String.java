@@ -47,13 +47,15 @@ public class Lab7String {
                     first = scanner.next().charAt(0);
                     System.out.print("How many number of letter will be copied: ");
                     count = scanner.nextInt(); scanner.nextLine();
-                    for(int i=0; i<chars.length; i++){
-                        if(chars[i] == first){
-                             startIndex = i;
-                             break;
-                        }
-
-                    }
+                    
+                    startIndex = input.indexOf(first);
+//                    for(int i=0; i<chars.length; i++){
+//                        if(chars[i] == first){
+//                             startIndex = i;
+//                             break;
+//                        }
+//
+//                    }
                     newString = new String(chars, startIndex, count);
                     break;
                 case 3:

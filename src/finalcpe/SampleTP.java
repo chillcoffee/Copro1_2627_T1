@@ -17,7 +17,7 @@ public class SampleTP {
         while(tries < 3){
             System.out.print("\nEnter a letter: ");
             char guess = scanner.next().charAt(0);
-
+            int index = word.indexOf(guess);
             for(int i=0; i < word.length(); i++){
                 if(letter[i] == guess)
                     System.out.print(guess+" ");
